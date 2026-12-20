@@ -1,4 +1,4 @@
-namespace core;
+namespace source_rename_core;
 
 import std;
 

@@ -1,7 +1,7 @@
 namespace source_rename;
 
 import std;
-import .internal.core;
+import .internal.source_rename_core;
 
 struct RenamePlan {
     ok:         bool = false,
@@ -19,7 +19,7 @@ fn rename_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn plan_rename(old_name: const u8[:], new_name: const u8[:], refs: i64, conflict_exists: bool) -> RenamePlan {
-    if !core::valid_new_ident(old_name) || !core::valid_new_ident(new_name) {
+    if !source_rename_core::valid_new_ident(old_name) || !source_rename_core::valid_new_ident(new_name) {
         return RenamePlan { ok: false, rc: 1, .. };
     }
     if refs <= 0 {

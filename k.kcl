@@ -1,6 +1,6 @@
 package {
     name = "source_rename"
-    version = "0.1.0"
+    version = "0.1.1"
     license = "MIT"
     edition = "2026"
     description = "K0913 K 重命名编辑计划 (开发与运维 / 编程语言工具)"
