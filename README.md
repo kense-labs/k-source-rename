@@ -1,6 +1,6 @@
 # k-source-rename
 
-K0913 · 重命名编辑计划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0913 · 重命名编辑计划 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 安全符号重命名编辑计划器，校验目标标识符语法、禁止重命名为关键字或与同作用域已有符号冲突，计算受影响引用编辑数。
 
@@ -11,7 +11,7 @@ K0913 · 重命名编辑计划 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) ·
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import source_rename;`：
 
 ```sh
-k add kense-labs/k-source-rename --version "^0.1.0"
+k add kense-labs/k-source-rename --version "^0.1.1"
 k lock
 k audit
 ```
