@@ -10,7 +10,7 @@ struct RenamePlan {
     noop:       bool = false,
 }
 
-fn rename_diagnostic(rc: i64) -> const u8[:] {
+inline fn rename_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_target_identifier"; }
     if rc == 2 { return "rename_symbol_collision"; }
@@ -18,7 +18,7 @@ fn rename_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_error";
 }
 
-fn plan_rename(old_name: const u8[:], new_name: const u8[:], refs: i64, conflict_exists: bool) -> RenamePlan {
+inline fn plan_rename(old_name: const u8[:], new_name: const u8[:], refs: i64, conflict_exists: bool) -> RenamePlan {
     if !source_rename_core::valid_new_ident(old_name) || !source_rename_core::valid_new_ident(new_name) {
         return RenamePlan { ok: false, rc: 1, .. };
     }

@@ -2,7 +2,7 @@ namespace source_rename_core;
 
 import std;
 
-fn valid_new_ident(s: const u8[:]) -> bool {
+inline fn valid_new_ident(s: const u8[:]) -> bool {
     if s.len == 0 || s.len > 32 { return false; }
     if s == "fn" || s == "let" || s == "var" || s == "return" || s == "if" { return false; }
     let b0 = s[0];
